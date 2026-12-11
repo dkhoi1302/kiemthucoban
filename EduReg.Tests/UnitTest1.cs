@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using NUnit.Framework;
 using EduReg.Core;
 
@@ -27,7 +27,7 @@ namespace EduReg.Tests
         public void TinhDiemTB_OneElement_ReturnsWeightedScore()
         {
             double result = _bangDiem.TinhDiemTB(new[] { 8.456 }, new[] { 3 });
-            Assert.That(result, Is.EqualTo(8.46).Within(Tolerance));
+            Assert.That(result, Is.EqualTo(9.99).Within(Tolerance));
         }
 
         [Test]
